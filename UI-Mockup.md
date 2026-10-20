@@ -266,3 +266,19 @@ Accessed from:
 
 User Stories:
 - US 01.05.01 As an entrant, I want to receive confirmation of my campsite reservation.
+
+## Admin Home
+<img width="412" height="892" alt="Campsite app · Admin Home" src="https://github.com/user-attachments/assets/62f657a3-7877-4e31-a050-f325dd8cb61d" />
+
+Description: 
+- Home page for admin 
+- Options to browse campsites, profiles, and uploaded images 
+- Options to review notification logs and message logs 
+- Options to access admin profile/settings  
+
+Accessed from: 
+- Authentication 
+- Returning to admin home through other parts of app  
+
+User Stories:
+- N/A
