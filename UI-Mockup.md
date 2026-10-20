@@ -1,0 +1,154 @@
+# Full Storyboard
+
+# Individual Screens
+
+## Loading Screen
+<img width="281" height="601" alt="image" src="https://github.com/user-attachments/assets/47bd3565-8c51-41ec-b90d-0e581aa5021a" />
+
+Accessed from:
+- User opening app
+
+Details:
+- Displays loading screen as app opens
+
+User Stories:
+- N/A
+
+## User Login
+<img width="243" height="521" alt="image" src="https://github.com/user-attachments/assets/5b542227-68d4-4e7b-aeee-388d02cf78e9" />
+
+Accessed from: 
+- Loading Screen
+- Admin Login
+
+Details:
+- Allows user to sign in as a standard user
+- Allows redirection to the registration page
+- Allow redirection to admin sign in
+
+User Stories:
+- N/A
+
+## User Registration
+<img width="245" height="520" alt="image" src="https://github.com/user-attachments/assets/61db0ee1-1863-428c-8d69-05314d4f5eda" />
+
+
+Accessed from:
+- User Login
+
+Details:
+- Allows user to register their account
+- Requires an email, username and password
+- Phone number only added from settings page
+
+User Stories:
+- N/A
+
+## Admin Login
+<img width="245" height="519" alt="image" src="https://github.com/user-attachments/assets/5d7f3c75-c6ff-4934-9602-72ac9838e977" />
+
+Accessed from:
+- User Login
+
+Details:
+- Allows an admin to login to the Admin view of the app
+
+User Stories:
+- N/A
+
+## Entrant Home
+<img width="282" height="602" alt="image" src="https://github.com/user-attachments/assets/5c799c46-9f11-4d84-9b01-31d5b7d56165" />
+
+Accessed from:
+- User Login
+- **ADD ALL HERE**
+
+Details:
+- Shows list of currently active campsites
+- Has search button and fileter button at top of screen
+- Banner for swwitching between main screens at the bottom of the screen
+
+User Stories:
+- US 01.01.01 As an entrant, I want to search for campsites.
+- US 01.01.02 As an entrant, I want to filter campsites by location, date, and number of guests.
+- US 01.01.03 As an entrant, I want to see a list of campsites based on my filters.
+- US 01.01.04 As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating.
+
+## Campsite Details
+<img width="278" height="609" alt="image" src="https://github.com/user-attachments/assets/c871dd54-0fa3-4458-a4a3-449f0b39ab91" />
+
+Details:
+- Contains details on the campsite (pictures, reviews, location, etc)
+- Allows joining the lottery for a campsite
+- Allows joining the lottery waitlist for a campsite if an active lottery is not on going
+- Allows user to leave a rating
+
+Accessed from:
+- Entrant Home
+
+User Stories:
+- US 01.01.05 As an entrant, I want to see details of a campsite.
+- US 01.01.06 As an entrant, I want to join an active lottery from the campsite details screen.
+- US 01.02.01 As an entrant, I want to join the waiting list for a campsite lottery.
+- US 01.13.01 As an entrant, I want to give a rating for a campsite. 
+
+## Camera
+<img width="251" height="522" alt="image" src="https://github.com/user-attachments/assets/f2e3f312-4816-473e-92cf-7c0b8a956457" />
+
+Details:
+- Camera screen for scanning QR codes
+
+Accessed from:
+- Entrant home
+- **ADD ALL HERE**
+
+User Stories:
+- US 01.12.01 As an entrant, I want to view campsite details by scanning the promotional QR code.
+
+## Entrant Profile/Settings
+<img width="281" height="598" alt="image" src="https://github.com/user-attachments/assets/62497f22-fc28-4f83-a1eb-94bd5b8c3b77" />
+
+Details:
+- Contains all user profile information
+- Allows user to change profile settings/preferences
+- Allows user to delete profile
+- Allows user to switch to campsite owner view
+
+Accessed from:
+- Entrant home
+- **ADD ALL HERE**
+- Entrant Profile Edit
+
+User Stories:
+- US 01.08.01 As an entrant, I want to delete my profile.
+- US 01.10.01 As an entrant, I want to opt out of receiving notifications.
+- US 01.11.01 As an entrant, I want to see the app policy and guidelines.
+
+## Entrant Profile Edit
+<img width="283" height="603" alt="image" src="https://github.com/user-attachments/assets/56b2d40f-6b3e-4020-b7d1-6a58a02e1d57" />
+
+Details:
+- Allows user to edit username, email, and phone number
+
+Accessed from:
+- Entrant Profile/Settings
+
+User Stories:
+- US 01.07.03 As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile.
+
+## Entrant Notifications:
+<img width="283" height="598" alt="image" src="https://github.com/user-attachments/assets/d0ce6d7f-25ea-4e43-8afe-43a14c7d6465" />
+
+Details:
+- Shows user list of notifications (Winning/losing lottery, reservation confirmation, cancellation confirmation)
+
+Accessed from:
+- Entrant home
+- **ADD ALL HERE**
+
+User Stories:
+- US 01.03.01 As an entrant, I want to receive a notification when I win the campsite lottery.
+- US 01.03.02 As an entrant, I want to receive a notification when I lose the campsite lottery.
+- US 01.05.02 As an entrant, I want to receive reservation by notification or downloadable CSV.
+- US 01.07.02 As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV.
+- US 01.05.01 As an entrant, I want to receive confirmation of my campsite reservation.
