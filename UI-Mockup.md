@@ -61,7 +61,10 @@ User Stories:
 
 Accessed from:
 - User Login
-- **ADD ALL HERE**
+- Entrant Camera
+- Entrant Notifications
+- Entrant Profile/Settings
+- All "Entrant List" screens
 
 Details:
 - Shows list of currently active campsites
@@ -100,7 +103,10 @@ Details:
 
 Accessed from:
 - Entrant home
-- **ADD ALL HERE**
+- Entrant Camera
+- Entrant Notifications
+- Entrant Profile/Settings
+- All "Entrant List" screens
 
 User Stories:
 - US 01.12.01 As an entrant, I want to view campsite details by scanning the promotional QR code.
@@ -116,7 +122,10 @@ Details:
 
 Accessed from:
 - Entrant home
-- **ADD ALL HERE**
+- Entrant Camera
+- Entrant Notifications
+- Entrant Profile/Settings
+- All "Entrant List" screens
 - Entrant Profile Edit
 
 User Stories:
@@ -144,7 +153,10 @@ Details:
 
 Accessed from:
 - Entrant home
-- **ADD ALL HERE**
+- Entrant Camera
+- Entrant Notifications
+- Entrant Profile/Settings
+- All "Entrant List" screens
 
 User Stories:
 - US 01.03.01 As an entrant, I want to receive a notification when I win the campsite lottery.
@@ -163,7 +175,9 @@ Details:
 
 Accessed from:
 - Entrant home
-- **ADD ALL HERE**
+- Entrant Camera
+- Entrant Notifications
+- Entrant Profile/Settings
 - All "Entrant List" screens
 
 User Stories:
@@ -181,7 +195,9 @@ Details:
 
 Accessed from:
 - Entrant home
-- **ADD ALL HERE**
+- Entrant Camera
+- Entrant Notifications
+- Entrant Profile/Settings
 - All "Entrant List" screens
 
 User Stories:
@@ -200,7 +216,9 @@ User Stories
 
 Accessed from:
 - Entrant home
-- **ADD ALL HERE**
+- Entrant Camera
+- Entrant Notifications
+- Entrant Profile/Settings
 - All "Entrant List" screens
 
 ## Entrant Lists - Lottery Results
@@ -212,7 +230,9 @@ Details:
 
 Accessed from:
 - Entrant home
-- **ADD ALL HERE**
+- Entrant Camera
+- Entrant Notifications
+- Entrant Profile/Settings
 - All "Entrant List" screens
 - Entrant Notifications
 
@@ -234,7 +254,7 @@ User Stories:
 - US 01.04.01 As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for.
 - US 01.04.02 As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want.
 
-## Reservation Confirmation
+## Entrant Reservation Confirmation
 <img width="284" height="603" alt="image" src="https://github.com/user-attachments/assets/1343d9c8-4837-428d-98c8-e643d365eefd" />
 
 Details:
