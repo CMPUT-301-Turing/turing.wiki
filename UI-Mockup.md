@@ -282,3 +282,36 @@ Accessed from: 
 
 User Stories:
 - N/A
+
+## Browse Profiles
+<img width="412" height="892" alt="Campsite app · Browse Profiles" src="https://github.com/user-attachments/assets/e25c3791-b4ff-468e-8cb1-76c3ca3db131" />
+
+Description: 
+- Shows list of all profiles 
+- Allows admin to remove profiles 
+- Allows admin to remove campsite owners that violate app policy
+
+Accessed from: 
+- Admin Home, selecting browse profiles  
+
+User Stories: 
+- US 03.02.01 As an admin, I want to remove profiles. 
+- US 03.05.01 As an admin, I want to browse profiles. 
+- US 03.07.01 As an admin, I want to remove campsite owners that violate app policy.
+
+## Browse Campistes
+<img width="412" height="892" alt="Campsite app · Browse Campsites" src="https://github.com/user-attachments/assets/09630d3d-c65a-4090-aa15-4b2b431aa1a4" />
+
+Description: 
+- Shows list of all registered campsites 
+- Allows admin to remove registered campsites  
+
+Accessed from: 
+- Admin Home, selecting browse campsites  
+
+User Stories: 
+- US 03.01.01 As an admin, I want to remove registered campsites. 
+- US 03.04.01 As an admin, I want to browse campsites.
+
+
+
