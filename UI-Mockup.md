@@ -520,3 +520,30 @@ User Stories:
 - US 02.08.01 As a campsite owner, I want to reject a reservation.
 - US 02.12.01 As a campsite owner, I want to message a user who is reserving my campsite.
 
+## Message Entrant
+<img width="285" height="600" alt="Message Entrant" src="https://github.com/user-attachments/assets/744ab6dd-2744-4b0c-80b2-5314c763cf7f" />
+
+Description:
+- Allows owner to send a message to a user who is reserving the owner's campsite
+
+Accessed from:
+- Reservations (Owner), selecting message on an active reservation
+
+User Stories:
+- US 02.12.01 As a campsite owner, I want to message a user who is reserving my campsite.
+
+## Notifications (Campsite Owner)
+<img width="285" height="600" alt="Notifications (Owner)" src="https://github.com/user-attachments/assets/10be0b46-7391-4b8f-949b-0414c89baf3a" />
+<img width="285" height="600" alt="Notifications (Owner) · New notification" src="https://github.com/user-attachments/assets/592e4718-475b-4168-b91f-947c7a099c6a" />
+
+Description:
+- Allows owner to send notifications to entrants who joined the waitlist for a campsite lottery
+- Shows list of all notifications the owner has sent
+
+Accessed from:
+- Campsite Owner Home, selecting notifications
+- Lottery Details/Waitlist, selecting send notification
+
+User Stories:
+- US 02.10.01 As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery.
+- US 02.10.02 As a campsite owner, I want to view a list of all notifications I have sent.
