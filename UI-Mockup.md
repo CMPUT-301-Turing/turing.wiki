@@ -339,11 +339,10 @@ Accessed from: 
 User Stories: 
 - US 03.08.01 As an admin, I want to review logs of all notifications.
 
-## Message Logs
-<img width="200" height="600" alt="Campsite app · Message Logs" src="https://github.com/user-attachments/assets/d75d5e02-8cc8-4778-a78a-88e21e10fd6f" />
+## Message Logs & Conversation History
+<img width="285" height="600" alt="Campsite app · Message Logs" src="https://github.com/user-attachments/assets/d75d5e02-8cc8-4778-a78a-88e21e10fd6f" />
 
-# Conversation History
-<img width="200" height="600" alt="Message Logs · Conversation history" src="https://github.com/user-attachments/assets/2d73ce2c-54b5-49ae-b462-d70e877135e8" />
+<img width="285" height="600" alt="Message Logs · Conversation history" src="https://github.com/user-attachments/assets/2d73ce2c-54b5-49ae-b462-d70e877135e8" />
 
 Description: 
 - Shows logs of all messages from campsite owners to entrants who reserved their campsite  
