@@ -370,7 +370,8 @@ User Stories:
 - US 03.11.01 As an admin, I should be able to be a campsite owner and/or entrant with my admin profile.
 
 ## Campsite Owner Home
-<img width="285" height="635" alt="Campsite app · Campsite Owner Home (2)" src="https://github.com/user-attachments/assets/94552e8d-d767-47b1-ad61-19efe48ff2aa" />
+<img width="285" height="600" alt="Campsite Owner Home" src="https://github.com/user-attachments/assets/3d937086-75f5-4bd5-8a69-f5e88d6c5c9c" />
+
 
 Description: 
 - Shows list of campsites owned by the user 
