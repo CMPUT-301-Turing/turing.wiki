@@ -255,7 +255,7 @@ User Stories:
 - US 01.04.02 As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want.
 
 ## Entrant Reservation Confirmation
-<img width="284" height="603" alt="image" src="https://github.com/user-attachments/assets/1343d9c8-4837-428d-98c8-e643d365eefd" />
+<img width="285" height="600" alt="image" src="https://github.com/user-attachments/assets/1343d9c8-4837-428d-98c8-e643d365eefd" />
 
 Details:
 - Shows confirmation that the reservation has been setup and accepted
@@ -268,7 +268,7 @@ User Stories:
 - US 01.05.01 As an entrant, I want to receive confirmation of my campsite reservation.
 
 ## Admin Home
-<img width="412" height="892" alt="Campsite app · Admin Home" src="https://github.com/user-attachments/assets/62f657a3-7877-4e31-a050-f325dd8cb61d" />
+<img width="285" height="600" alt="Campsite app · Admin Home" src="https://github.com/user-attachments/assets/62f657a3-7877-4e31-a050-f325dd8cb61d" />
 
 Description: 
 - Home page for admin 
@@ -284,7 +284,7 @@ User Stories:
 - N/A
 
 ## Browse Profiles
-<img width="412" height="892" alt="Campsite app · Browse Profiles" src="https://github.com/user-attachments/assets/e25c3791-b4ff-468e-8cb1-76c3ca3db131" />
+<img width="285" height="600" alt="Campsite app · Browse Profiles" src="https://github.com/user-attachments/assets/e25c3791-b4ff-468e-8cb1-76c3ca3db131" />
 
 Description: 
 - Shows list of all profiles 
@@ -300,7 +300,7 @@ User Stories: 
 - US 03.07.01 As an admin, I want to remove campsite owners that violate app policy.
 
 ## Browse Campistes
-<img width="412" height="892" alt="Campsite app · Browse Campsites" src="https://github.com/user-attachments/assets/09630d3d-c65a-4090-aa15-4b2b431aa1a4" />
+<img width="285" height="600" alt="Campsite app · Browse Campsites" src="https://github.com/user-attachments/assets/09630d3d-c65a-4090-aa15-4b2b431aa1a4" />
 
 Description: 
 - Shows list of all registered campsites 
