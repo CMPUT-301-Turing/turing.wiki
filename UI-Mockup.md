@@ -356,3 +356,15 @@ Conversation History Accessed From:
 User Stories: 
 - US 03.12.01 As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.
 
+## Admin Profile / Settings
+<img width="285" height="600" alt="Settings" src="https://github.com/user-attachments/assets/e91b45e3-a0f3-4e3e-a9be-055204e0263c" />
+
+Description:
+- Allows admin to switch to campsite owner and/or entrant view with admin profile
+- Contains admin profile settings
+
+Accessed from:
+- Admin Home, selecting profile/settings
+
+User Stories:
+- US 03.11.01 As an admin, I should be able to be a campsite owner and/or entrant with my admin profile.
