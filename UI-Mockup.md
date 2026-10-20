@@ -408,7 +408,8 @@ User Stories: 
 - US 02.11.01 As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation.
 
 ## Campsite Details (Owner View)
-<img width="285" height="1350" alt="Campsite app · Campsite Details (Owner View)" src="https://github.com/user-attachments/assets/4ac8e0c8-60e8-4de5-b243-e18faa0627a7" />
+<img width="285" height="1350" alt="Campsite Details (Owner View)" src="https://github.com/user-attachments/assets/b9e3157d-7a15-438f-950d-ece2d38223b5" />
+
 
 Description: 
 - Shows details of a campsite owned by the user 
@@ -416,7 +417,7 @@ Description: 
 - Allows owner to edit campsite details 
 - Allows owner to generate/view QR code 
 - Allows owner to create/update lottery listing 
-- Allows owner to view waitlist and reservations  
+- Allows owner to view lottery & waitlist details and reservations  
 
 Accessed from: 
 - Campsite Owner Home, selecting a campsite 
@@ -464,7 +465,6 @@ User Stories:
 ## Edit Lottery
 <img width="285" height="950" alt="Edit Lottery" src="https://github.com/user-attachments/assets/f512e2a7-a809-4887-85f4-7faac89435e9" />
 
-
 Description:
 - Form to update an existing campsite lottery listing
 - Allows updating selected campsites
@@ -480,3 +480,43 @@ User Stories:
 - US 02.04.04 As a campsite owner, I want to set a booking period.
 - US 02.04.05 As a campsite owner, I want to set the number of lottery winners.
 - US 02.04.07 As a campsite owner, I want to optionally set a capacity for my lottery waitlist.
+
+## Lottery & Waitlist Details
+<img width="285" height="1350" alt="Lottery Details and Waitlist" src="https://github.com/user-attachments/assets/45b1c3b5-6bd0-40a3-b107-5d0314374ca5" />
+
+Description:
+- Shows details of an active or past lottery
+- Shows system status for automatic winner draw after registration period
+- Shows list of entrants who joined the waitlist
+- Allows owner to send notifications to waitlist entrants
+
+Accessed from:
+- Campsite Details (Owner View), selecting lottery & waitlist details at the bottom of the page under View
+
+User Stories:
+- US 02.05.01 As a campsite owner, I want the system to automatically draw winners after the registration period ends.
+- US 02.09.01 As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery.
+
+## Reservations - Active - Past - Cancelled
+<img width="285" height="600" alt="Active" src="https://github.com/user-attachments/assets/dea20950-7293-4d60-9487-7787e4b6212a" />
+
+<img width="285" height="600" alt="Past" src="https://github.com/user-attachments/assets/d6e8747a-4bf7-4b22-bd95-93248639a704" />
+
+<img width="285" height="600" alt="Cancelled" src="https://github.com/user-attachments/assets/60eaf42b-2f42-4f3d-ae65-c17e02c8e6cd" />
+
+Description:
+- Shows a list of active, past, and cancelled reservations
+- Allows owner to reject a reservation
+- Allows owner to message a user who is reserving their campsite
+
+Accessed from:
+- Campsite Owner Home, selecting reservations
+- Campsite Details (Owner View), selecting view reservations
+
+User Stories:
+- US 02.07.01 As a campsite owner, I want to view a list of active reservations.
+- US 02.07.02 As a campsite owner, I want to view a list of past reservations.
+- US 02.07.03 As a campsite owner, I want to view a list of cancelled reservations.
+- US 02.08.01 As a campsite owner, I want to reject a reservation.
+- US 02.12.01 As a campsite owner, I want to message a user who is reserving my campsite.
+
