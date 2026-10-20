@@ -246,4 +246,174 @@
     </tr>
 </table>
 
+## US 02
+<table>
+    <tr>
+        <th colspan="2">CampsiteOwner</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Maintain associations with campsites owned by the user<br>
+            - Provide ownership information needed by authorized workflows
+        </td>
+        <td>
+            - Campsite (to link properties)<br>
+            - Lottery (to manage events for properties)<br>
+            - Message (to communicate with entrants)
+        </td>
+    </tr>
+</table>
 
+<table>
+    <tr>
+        <th colspan="2">Campsite</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Maintain campsite attributes, description, location, capacity, and relevant rules<br>
+            - Maintain campsite ownership information<br>
+            - Own the campsite's bookable dates and scheduling restrictions<br>
+            - Provide campsite details needed by other workflows
+        </td>
+        <td>
+            - CampsiteOwner (to verify ownership)<br>
+            - AvailabilitySchedule (to handle date constraints)
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">Lottery</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Maintain registration period, lottery status, and selection rules<br>
+            - Reference one or more participating campsites<br>
+            - Own and consult the associated waiting list<br>
+            - Maintain winner entrant IDs and their selection/response statuses
+        </td>
+        <td>
+            - Campsite (to link the event to a property)<br>
+            - WaitingList (to hold the entrants)
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">LotteryManager</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Detect closed registration windows and trigger lottery selections<br>
+            - Coordinate win/loss alert delivery based on draw results<br>
+            - Trigger replacement winner draws when initial winners decline or expire
+        </td>
+        <td>
+            - Lottery (to read rules and trigger state changes)<br>
+            - WaitingList (to execute the draw against the pool)<br>
+            - Notification (to dispatch alerts)
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">WaitingList</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Maintain the pool of registered entrants for a specific lottery<br>
+            - Enforce maximum capacity rules if configured by the owner<br>
+            - Prevent duplicate entries<br>
+            - Provide the candidate pool for winner selection
+        </td>
+        <td>
+            - Entrant (the users in the pool)<br>
+            - LotteryManager (to provide candidates for the draw)
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">Message</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Maintain sender, recipient, associated reservation, content, and timestamp<br>
+            - Provide message details for audit logging
+        </td>
+        <td>
+            - User (to link sender and receiver)<br>
+            - Reservation (to link the context of the message)
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">ImageService</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Handle image uploads for user profiles and campsite banners<br>
+            - Provide public image URIs/references to the UI
+        </td>
+        <td>
+            - User (for profile avatars)<br>
+            - Campsite (for promotional banners)
+        </td>
+    </tr>
+</table>
+
+## US 03
+<table>
+    <tr>
+        <th colspan="2">Administrator</th>
+    </tr>
+    <tr>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+    </tr>
+    <tr>
+        <td>
+            - Maintain administrative access and identity<br>
+            - Provide identity verification for system moderation workflows
+        </td>
+        <td>
+            - User (to remove profiles)<br>
+            - Campsite (to remove listings)<br>
+            - ImageService (to remove media)
+        </td>
+    </tr>
+</table>
