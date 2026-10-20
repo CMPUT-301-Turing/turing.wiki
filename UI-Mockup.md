@@ -1,5 +1,9 @@
 # Full Storyboard
+<a href="https://github.com/user-attachments/assets/2c7202c4-3a48-4edf-9641-3a22d322f260">
+  <img width="900" alt="CMPUT 301 Storyboard" src="https://github.com/user-attachments/assets/2c7202c4-3a48-4edf-9641-3a22d322f260" />
+</a>
 
+Click image for full view of storyboard
 
 
 # Individual Screens
