@@ -299,7 +299,7 @@ User Stories: 
 - US 03.05.01 As an admin, I want to browse profiles. 
 - US 03.07.01 As an admin, I want to remove campsite owners that violate app policy.
 
-## Browse Campistes
+## Browse Campsites
 <img width="285" height="600" alt="Campsite app · Browse Campsites" src="https://github.com/user-attachments/assets/09630d3d-c65a-4090-aa15-4b2b431aa1a4" />
 
 Description: 
@@ -313,5 +313,47 @@ User Stories: 
 - US 03.01.01 As an admin, I want to remove registered campsites. 
 - US 03.04.01 As an admin, I want to browse campsites.
 
+## Browse Images
+<img width="285" height="600" alt="Campsite app · Browse Images (1)" src="https://github.com/user-attachments/assets/d98efed5-7271-4fc5-9843-9ea2eb90fcfd" />
 
+Description: 
+- Shows list of uploaded images 
+- Allows admin to remove images if necessary  
+
+Accessed from: 
+- Admin Home, selecting browse uploaded images  
+
+User Stories: 
+- US 03.03.01 As an admin, I want to remove images. 
+- US 03.06.01 As an admin, I want to browse uploaded images so I can remove them if necessary.
+
+## Notification Logs
+<img width="285" height="600" alt="Campsite app · Notification Logs" src="https://github.com/user-attachments/assets/d7421125-470a-4863-ab3f-2cfd195fdcaa" />
+
+Description: 
+- Shows logs of all notifications  
+
+Accessed from: 
+- Admin Home, selecting notification logs  
+
+User Stories: 
+- US 03.08.01 As an admin, I want to review logs of all notifications.
+
+## Message Logs
+<img width="200" height="600" alt="Campsite app · Message Logs" src="https://github.com/user-attachments/assets/d75d5e02-8cc8-4778-a78a-88e21e10fd6f" />
+
+# Conversation History
+<img width="200" height="600" alt="Message Logs · Conversation history" src="https://github.com/user-attachments/assets/2d73ce2c-54b5-49ae-b462-d70e877135e8" />
+
+Description: 
+- Shows logs of all messages from campsite owners to entrants who reserved their campsite  
+
+Message Logs Accessed From:
+- Admin Home, selecting message logs
+
+Conversation History Accessed From:
+- Message Logs, selecting conversation box
+
+User Stories: 
+- US 03.12.01 As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.
 
