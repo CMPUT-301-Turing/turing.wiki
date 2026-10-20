@@ -1,4 +1,7 @@
-# Full Storyboard
+# Full Storyb
+<img width="11435" height="9187" alt="CMPUT 301 Storyboard" src="https://github.com/user-attachments/assets/a9c9874f-d778-4e5c-9d49-95f3a5e8868c" />
+oard
+
 
 # Individual Screens
 
