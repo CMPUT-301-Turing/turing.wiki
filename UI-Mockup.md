@@ -385,3 +385,23 @@ Accessed from: 
 
 User Stories: 
 - US 02.03.01 As a campsite owner, I want to view a list of my campsites.
+
+## Campsite Registration
+<img width="285" height="1350" alt="Campsite app · Campsite Registration" src="https://github.com/user-attachments/assets/8c8d681a-935c-423b-894a-a0c50f42fa2f" />
+
+<img width="285" height="1350" alt="Campsite app · Edit Campsite" src="https://github.com/user-attachments/assets/92cbf268-14d7-4069-ba97-00a59815942c" />
+
+Description: 
+- Form to register a new campsite or edit an existing campsite 
+- Fields include name, location, description (amenities), maximum occupancy, map location, optional image, tags, rules and policies 
+- Allows owner to set whether entrants must confirm rules and policies before reservation  
+
+Accessed from: 
+- Campsite Owner Home, selecting register new campsite or by clicking on a my campsites specific campsite box 
+- Campsite Details (Owner View), selecting edit/update  
+
+User Stories: 
+- US 02.01.01 As a campsite owner, I want to register my campsite with the app. 
+- US 02.01.02 As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags. 
+- US 02.01.03 As a campsite owner, I want to update details about my campsite. 
+- US 02.11.01 As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation.
