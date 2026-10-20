@@ -368,3 +368,21 @@ Accessed from:
 
 User Stories:
 - US 03.11.01 As an admin, I should be able to be a campsite owner and/or entrant with my admin profile.
+
+## Campsite Owner Home
+<img width="285" height="600" alt="Campsite app · Campsite Owner Home" src="https://github.com/user-attachments/assets/b39a051f-2a76-47bb-bd78-d99797ae4fb8" />
+
+
+Description: 
+- Shows list of campsites owned by the user 
+- Options to register a new campsite 
+- Options to manage reservations and notifications 
+- Options for switching screens on bottom of page  
+
+Accessed from: 
+- Authentication 
+- Entrant Profile/Settings (switch to campsite owner view) 
+- Returning to owner home through other parts of app  
+
+User Stories: 
+- US 02.03.01 As a campsite owner, I want to view a list of my campsites.
