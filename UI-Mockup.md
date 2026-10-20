@@ -74,7 +74,7 @@ User Stories:
 - US 01.01.03 As an entrant, I want to see a list of campsites based on my filters.
 - US 01.01.04 As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating.
 
-## Campsite Details
+## Entrant Campsite Details
 <img width="278" height="609" alt="image" src="https://github.com/user-attachments/assets/c871dd54-0fa3-4458-a4a3-449f0b39ab91" />
 
 Details:
@@ -92,7 +92,7 @@ User Stories:
 - US 01.02.01 As an entrant, I want to join the waiting list for a campsite lottery.
 - US 01.13.01 As an entrant, I want to give a rating for a campsite. 
 
-## Camera
+## Entrant Camera
 <img width="251" height="522" alt="image" src="https://github.com/user-attachments/assets/f2e3f312-4816-473e-92cf-7c0b8a956457" />
 
 Details:
@@ -151,4 +151,98 @@ User Stories:
 - US 01.03.02 As an entrant, I want to receive a notification when I lose the campsite lottery.
 - US 01.05.02 As an entrant, I want to receive reservation by notification or downloadable CSV.
 - US 01.07.02 As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV.
+- US 01.05.01 As an entrant, I want to receive confirmation of my campsite reservation.
+
+## Entrant List - Active Reservations
+<img width="280" height="597" alt="image" src="https://github.com/user-attachments/assets/94f9e8d5-b58a-49c2-93fe-b2816df23c93" />
+
+Details:
+- Contains a list of active reservations
+- Allows user to cancel reservations
+- Allows download of reservation CSV's
+
+Accessed from:
+- Entrant home
+- **ADD ALL HERE**
+- All "Entrant List" screens
+
+User Stories:
+- US 01.06.01 As an entrant, I want to view a list of my active reservations.
+- US 01.07.01 As an entrant, I want to cancel my campsite reservation.
+- US 01.05.02 As an entrant, I want to receive reservation by notification or downloadable CSV.
+
+## Entrant List - Inactive Reservations
+<img width="279" height="596" alt="image" src="https://github.com/user-attachments/assets/747e5229-fc81-4f99-984e-8fd8f7cc4155" />
+
+Details:
+- View current list of past and cancelled reservations
+- Download the reservation CSV for past reservations
+- Download the cancellation CSV for cancelled reservations
+
+Accessed from:
+- Entrant home
+- **ADD ALL HERE**
+- All "Entrant List" screens
+
+User Stories:
+- US 01.06.02 As an entrant, I want to view a list of my past reservations.
+- US 01.07.02 As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV.
+
+## Entrant Lists - Waitlists and Lotteries
+<img width="282" height="599" alt="image" src="https://github.com/user-attachments/assets/ef766b14-317a-44f5-9829-233d66e7fa83" />
+
+Details:
+- View current list of lottery/waitlist entries
+- Allows user to leave a lottery or waitlist
+
+User Stories
+- US 01.02.02 As an entrant, I want to leave the waiting list for a campsite lottery.
+
+Accessed from:
+- Entrant home
+- **ADD ALL HERE**
+- All "Entrant List" screens
+
+## Entrant Lists - Lottery Results
+<img width="281" height="602" alt="image" src="https://github.com/user-attachments/assets/f4cbe3a2-cedf-4d52-ac7f-628460c9918d" />
+
+Details:
+- Allows user to see status of lotteries they've taken part in
+- Allows user to accept or decline a won lottery, taking them to the "Reservation Setup" screen if accepted
+
+Accessed from:
+- Entrant home
+- **ADD ALL HERE**
+- All "Entrant List" screens
+- Entrant Notifications
+
+User Stories:
+- US 01.04.03 As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me.
+
+## Entrant Reservation Setup
+<img width="285" height="600" alt="image" src="https://github.com/user-attachments/assets/7160fe33-021b-40d3-a612-e938bb882999" />
+
+Details:
+- Allows entrant to setup dates for an accepted reservation
+- Allows declining lottery
+
+Accessed from:
+- Entrant List - Lottery Results
+
+User Stories:
+- US 01.04.03 As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me.
+- US 01.04.01 As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for.
+- US 01.04.02 As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want.
+
+## Reservation Confirmation
+<img width="284" height="603" alt="image" src="https://github.com/user-attachments/assets/1343d9c8-4837-428d-98c8-e643d365eefd" />
+
+Details:
+- Shows confirmation that the reservation has been setup and accepted
+- Shows campsite and dates for given reservation
+
+Accessed from: 
+- Entrant Reservation Setup
+
+User Stories:
 - US 01.05.01 As an entrant, I want to receive confirmation of my campsite reservation.
