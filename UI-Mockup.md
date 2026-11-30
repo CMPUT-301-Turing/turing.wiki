@@ -1,68 +1,25 @@
 # Full Storyboard
 
-<a href="https://github.com/user-attachments/assets/d70610da-9ef0-4ffe-8c3d-bec0660a9a08">
-  <img width="900" alt="CMPUT 301 Storyboard" src="https://github.com/user-attachments/assets/d70610da-9ef0-4ffe-8c3d-bec0660a9a08" />
+<a href="https://github.com/user-attachments/assets/f28d2f0d-3724-42d4-81be-2b78c1426317">
+  <img width="900" alt="CMPUT 301 Storyboard" src="https://github.com/user-attachments/assets/f28d2f0d-3724-42d4-81be-2b78c1426317" />
 </a>
-
 
 Click image for full view of storyboard
 
 
 # Individual Screens
 
-## Loading Screen
-<img width="281" height="601" alt="image" src="https://github.com/user-attachments/assets/47bd3565-8c51-41ec-b90d-0e581aa5021a" />
+# Role Selection Screen
+<img width="324" height="711" alt="image" src="https://github.com/user-attachments/assets/3497dde5-71d4-478f-82dd-7c2357d57823" />
 
 Accessed from:
-- User opening app
+- Opening the app
 
 Details:
-- Displays loading screen as app opens
+- Shows list of valid roles the user can select
 
 User Stories:
-- N/A
-
-## User Login
-<img width="243" height="521" alt="image" src="https://github.com/user-attachments/assets/5b542227-68d4-4e7b-aeee-388d02cf78e9" />
-
-Accessed from: 
-- Loading Screen
-- Admin Login
-
-Details:
-- Allows user to sign in as a standard user
-- Allows redirection to the registration page
-- Allow redirection to admin sign in
-
-User Stories:
-- N/A
-
-## User Registration
-<img width="245" height="520" alt="image" src="https://github.com/user-attachments/assets/61db0ee1-1863-428c-8d69-05314d4f5eda" />
-
-
-Accessed from:
-- User Login
-
-Details:
-- Allows user to register their account
-- Requires an email, username and password
-- Phone number only added from settings page
-
-User Stories:
-- N/A
-
-## Admin Login
-<img width="245" height="519" alt="image" src="https://github.com/user-attachments/assets/5d7f3c75-c6ff-4934-9602-72ac9838e977" />
-
-Accessed from:
-- User Login
-
-Details:
-- Allows an admin to login to the Admin view of the app
-
-User Stories:
-- N/A
+N/A
 
 ## Entrant Home
 <img width="282" height="602" alt="image" src="https://github.com/user-attachments/assets/5c799c46-9f11-4d84-9b01-31d5b7d56165" />
